@@ -12,7 +12,7 @@ My name is Binghui Li. I am a fourth-year Ph.D. student in [The Center for Machi
 
 I currently focus on the theoretical foundations of large language model (LLM) pre-training, particularly scaling laws and optimization dynamics. Our recent work explores optimizers [[14](#paper-14), [17](#paper-17), [19](#paper-19)], learning-rate schedules [[10](#paper-10), [15](#paper-15)], batch-size schedules [[12](#paper-12)], data reuse [[11](#paper-11)], and model merging [[20](#paper-20)]. A major thread of my research is the development of **functional scaling laws (FSL)** [[10](#paper-10), [12](#paper-12), [15](#paper-15), [17](#paper-17), [20](#paper-20)]. In this line of work, we develop a framework to characterize learning dynamics and understand how optimization choices shape scaling behavior. Through these efforts, we aim to provide principled guidance for efficient LLM pre-training.
 
-If you are interested, please feel free to contact me (libinghui@pku.edu.cn or [WeChat](https://libinghui0000.github.io/WeChat.png))!
+<strong style="color: #d32f2f;">If you are interested, please feel free to contact me (<a href="mailto:libinghui@pku.edu.cn" style="color: inherit;">libinghui@pku.edu.cn</a> or <a href="https://libinghui0000.github.io/WeChat.png" style="color: inherit;">WeChat</a>)!</strong>
 
 Education
 =====
