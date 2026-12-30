@@ -10,7 +10,7 @@ redirect_from:
 
 My name is Binghui Li. I am a fourth-year Ph.D. student in [The Center for Machine Learning Research (CMLR)](https://cmlr.pku.edu.cn/About/Introduction/index.htm), Peking University, where I am extremely fortunate to be advised by [Prof. Liwei Wang](http://www.liweiwang-pku.com/) and [Prof. Lei Wu](https://leiwu0.github.io/). I am also pleased to have worked closely with [Prof. Yuanzhi Li](https://scholar.google.com/citations?user=aHtfItQAAAAJ&hl=en), [Prof. Ruoyu Sun](https://ruoyus.github.io/), [Prof. Jian Li](https://people.iiis.tsinghua.edu.cn/~jianli/), [Prof. Kaifeng Lyu](https://kaifeng.ac/), and [Prof. Pinyan Lu](http://pinyanlu.com/). Before joining CMLR, I received my Bachelor’s degree in Intelligence Science and Technology (Honor Track) from [Turing Class](https://cfcs.pku.edu.cn/english/research/turing_program/introduction1/index.htm), Peking University. 
 
-I currently focus on the theoretical foundations of large language model (LLM) pre-training, particularly scaling laws and optimization dynamics. Our recent work explores optimizers [[14](#paper-14), [17](#paper-17), [18](#paper-18)], learning-rate schedules [[10](#paper-10), [15](#paper-15)], batch-size schedules [[12](#paper-12)], and data reuse [[11](#paper-11)]. A major thread of my research is the development of **functional scaling laws (FSL)** [[10](#paper-10), [12](#paper-12), [15](#paper-15), [17](#paper-17)]. In this line of work, we develop a framework to characterize learning dynamics and understand how optimization choices shape scaling behavior. Through these efforts, we aim to provide principled guidance for efficient LLM pre-training.
+I currently focus on the theoretical foundations of large language model (LLM) pre-training, particularly scaling laws and optimization dynamics. Our recent work explores optimizers [[14](#paper-14), [17](#paper-17), [19](#paper-19)], learning-rate schedules [[10](#paper-10), [15](#paper-15)], batch-size schedules [[12](#paper-12)], data reuse [[11](#paper-11)], and model merging [[20](#paper-20)]. A major thread of my research is the development of **functional scaling laws (FSL)** [[10](#paper-10), [12](#paper-12), [15](#paper-15), [17](#paper-17), [20](#paper-20)]. In this line of work, we develop a framework to characterize learning dynamics and understand how optimization choices shape scaling behavior. Through these efforts, we aim to provide principled guidance for efficient LLM pre-training.
 
 If you are interested, please feel free to contact me (libinghui@pku.edu.cn or [WeChat](https://libinghui0000.github.io/WeChat.png))!
 
@@ -25,7 +25,7 @@ Education
 Research Experience
 =====
 
-- **(Research Intern) [ByteDance Seed, Edge Group](https://seed.bytedance.com/en/seed-edge), 2026.2-now**
+- **(Research Intern) [ByteDance Seed, Edge Group, Top Seed Intern](https://seed.bytedance.com/en/seed-edge), 2026.2-now**
   <br/>
   Research on scaling laws and optimization dynamics for large language model pre-training.
 
@@ -36,8 +36,8 @@ Research Highlights
 
 I study scaling laws and optimization dynamics to understand LLM pre-training and improve its efficiency.
 
-- **Functional scaling laws and training schedules.** We develop a framework of functional scaling laws (FSL) to characterize learning dynamics and the effects of learning-rate schedules [[10](#paper-10)]. Building on this framework, we study optimal learning-rate schedules [[15](#paper-15)], batch-size scheduling [[12](#paper-12)], and differences in scaling behavior between SignSGD and SGD [[17](#paper-17)].
-- **Optimization dynamics and parameterization.** We investigate Muon's training dynamics and scaling laws in associative memory learning [[14](#paper-14)], as well as when and how it acts as a preconditioner in the presence of structured gradient noise [[18](#paper-18)]. We also study the role of scale vectors in LLMs—parameters that are small in number but significant in their effects [[16](#paper-16)].
+- **Functional scaling laws and training schedules.** We develop a framework of functional scaling laws (FSL) to characterize learning dynamics and the effects of learning-rate schedules [[10](#paper-10)]. Building on this framework, we study optimal learning-rate schedules [[15](#paper-15)], batch-size scheduling [[12](#paper-12)], differences in scaling behavior between SignSGD and SGD [[17](#paper-17)], and how model merging reshapes learning dynamics [[20](#paper-20)].
+- **Optimization dynamics and parameterization.** We investigate Muon's training dynamics and scaling laws in associative memory learning [[14](#paper-14)], as well as when and how it acts as a preconditioner in the presence of structured gradient noise [[19](#paper-19)]. We also study the role of scale vectors in LLMs—parameters that are small in number but significant in their effects [[16](#paper-16)]—and the expressive power of linear Transformers [[18](#paper-18)].
 - **Data reuse and multi-epoch scaling.** We study how repeated training on finite datasets affects scaling behavior, characterizing how the benefits of data reuse depend on dataset size and distribution [[11](#paper-11)].
 
 ## AI Safety: Foundations of Adversarial Robustness
@@ -54,9 +54,17 @@ Publications & Preprints
 =====
 \* indicates equal contribution, &dagger; means project lead.
 
-- <span id="paper-18"></span>**[18] (Preprint) [When and How Does Muon Precondition? The Role of Structured Gradient Noise](https://arxiv.org/abs/2610.31728)**
+- <span id="paper-20"></span>**[20] (ICLR 2027) [Model Merging Reshapes Learning Dynamics: A Functional Scaling Law Perspective](https://libinghui0000.github.io/)**
+  <br/>
+  _**Binghui Li**\*, Qinhan Yu\*, Lei Wu, Yuxin Fang_
+
+- <span id="paper-19"></span>**[19] (ICLR 2027) [When and How Does Muon Precondition? The Role of Structured Gradient Noise](https://arxiv.org/abs/2610.31728)**
   <br/>
   _Xiaoran Chen\*, **Binghui Li**\* &dagger; , Liwei Wang, Pinyan Lu_
+
+- <span id="paper-18"></span>**[18] (ICLR 2027) [Exponential Separation between Linear Transformers and Janossy Pooling Networks from a Functional Perspective](https://libinghui0000.github.io/)**
+  <br/>
+  _Yuhao Liu, Shaobo Zhang, Zilin Wang, Lei Wu, **Binghui Li**_
 
 - <span id="paper-17"></span>**[17] (NeurIPS 2026, Spotlight (top 0.95%)) [When and How SignSGD Outperforms SGD: A Functional Scaling Law Perspective](https://arxiv.org/abs/2611.16560)**
   <br/>
