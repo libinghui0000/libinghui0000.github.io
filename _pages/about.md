@@ -22,12 +22,12 @@ Education
   <br/>
   _Overall GPA: 3.82 / 4.00, Average Score: 90.2 / 100, Rank: 2 / 81_
 
-Research Experience
+Experience
 =====
 
-- **(Research Intern) [ByteDance Seed, Edge Group, Top Seed Intern](https://seed.bytedance.com/en/seed-edge), 2026.2-now**
+- **[ByteDance Seed, Foundation Model](https://seed.bytedance.com/en/), Top Seed Intern, Feb. 2026–Present**
   <br/>
-  Research on scaling laws and optimization dynamics for large language model pre-training.
+  Work on scaling laws and optimization for LLM pre-training.
 
 Research Highlights
 =====
