@@ -25,7 +25,7 @@ Education
 Experience
 =====
 
-- **[ByteDance Seed, Foundation Model](https://seed.bytedance.com/en/), Top Seed Intern, Feb. 2026–Present**
+- **[ByteDance Seed](https://seed.bytedance.com/en/), Foundation Model, Top Seed Intern, Feb. 2026–Present**
   <br/>
   Work on scaling laws and optimization for LLM pre-training.
 
